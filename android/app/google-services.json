@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "734017585183",
+    "project_id": "qwekshop",
+    "storage_bucket": "qwekshop.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:734017585183:android:3ca85a76819c627a02152a",
+        "android_client_info": {
+          "package_name": "com.qwekshop.qwekshop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD2uSwgBlwAW_PReQuajmTVhUAPjJE0_vo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

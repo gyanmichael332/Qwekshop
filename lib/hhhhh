@@ -1,0 +1,195 @@
+## General Fields (these apply to all products, regardless of category)
+- Product Name: Required text field
+- Brand: Required text field
+- Price: Required number field (decimal allowed, e.g., 899.99)
+- Stock: Required integer field (e.g., 25)
+- Description: Required multi-line text field
+- Images: Exactly 4 images required (from gallery)
+- Whatsapp: Required integer field
+- CallNumber: Required integer field
+- Popular: Boolean true or false
+
+
+## Categories and Subcategories
+- Mobile Phones and Tablets
+  - Mobile Phones
+  - Accessories for Phone
+  - Smart Watches
+  - Tablets
+
+- Electronics
+  - Laptops and Computer
+  - Audio and Equipments
+  - Computer Accessories
+  - Headphones
+  - Softwares
+  - Networking Products
+
+- Beauty and Health Care
+  - Oral Care
+  - Body Care
+  - Fragrances
+
+- Fashion
+  - Kids
+  - Adults
+
+- Services
+  - Rental
+  - Education
+  - Cleaning
+  - I.T
+  - Photography and Video Graphy
+
+
+
+
+## Specifications by Subcategory
+For each subcategory, list the spec fields with details like: field name, type (text/number), required/optional, hint (optional), and any special handling (e.g., comma-separated list).
+
+- Mobile Phones (under Category1)
+  - Condition
+  - Model
+  - Internal Storage
+  - RAM
+  - Color
+  - Operating System
+
+ - Accessories for Phone(under Category1)
+   - Condition
+   - Type
+   - Color
+
+
+- Smart Watches(under Category1)
+  - Condition
+  - Type
+  - Color
+
+
+- Tablets(under Category1)
+  - Condition
+  - Model
+  - Internal Storage
+  - RAM
+  - Color
+  - Operating System
+
+- Laptops and Computer (under Category1)
+  - Condition
+  - Model
+  - RAM
+  - Color
+  - Operating System
+  - Type
+  - Processor
+  - Storage Capacity
+  - Storage Type
+  - Graphic Card
+  - Number of Cores
+
+- Audio and Equipments(under Category1)
+  - Condition
+  - Type
+  - Speaker Connectivity
+
+  - Computer Accessories (under Category1)
+    - Type
+
+
+- Headphones (under Category1)
+  - Type
+  - Condition
+  - Connectivity
+
+  - Software (under Category1)
+    - name
+    - Platform
+    - Version
+    - Type
+    - Format Download
+
+    - Networking Products (under Category1)
+      - Type
+      - Model
+      - Number Of LAN points
+      - Condition
+      - Max LAN Speed
+
+      - Oral Care(under Category1)
+        - Type
+        - Flavor
+        - Ingredients
+        - Features
+
+        - Body Care(under Category1)
+          - Type
+          - Volume
+          - Gender
+
+          - Fragrances(under Category1)
+            - Type
+            - Volume
+            - Gender
+
+            - Kids (under Category1)
+              - Type
+              - Gender
+              - Size
+              - Color
+
+              - Adults (under Category1)
+                - Type
+                - Gender
+                - Size
+                - Color
+
+                - Rental(under Category1)
+                  - Type
+                  - Specialization
+                  - Name
+                  - Duration
+
+                  - Education(under Category1)
+                    - Type
+                    - Specialization
+                    - Name
+                    - Duration
+
+                    - Cleaning(under Category1)
+                      - Type
+                                        - Specialization
+                                        - Name
+                                        - Duration
+
+                      - Education (under Category1)
+                        - Type
+                                          - Specialization
+                                          - Name
+                                          - Duration
+
+                        - Cleaning(under Category1)
+                          -- Type
+                                             - Specialization
+                                             - Name
+                                             - Duration
+
+                          - I.T (under Category1)
+                            - Type
+                                              - Specialization
+                                              - Name
+                                              - Duration
+
+                            - Photography and Video (under Category1)
+                              - Type
+                                                - Specialization
+                                                - Name
+                                                - Duration
+
+
+
+## Other Customizations (optional)
+- Firebase collection name? (default: 'all_products')
+- Image upload path? (default: 'products/{productId}/image_{i}.jpg')
+- Any additional logic? (e.g., "Auto-set type to subcategory name")
+- Platform specifics? (e.g., extra web handling)

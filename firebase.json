@@ -1,0 +1,33 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "qwekshop",
+          "appId": "1:734017585183:android:3ca85a76819c627a02152a",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "qwekshop",
+          "configurations": {
+            "android": "1:734017585183:android:3ca85a76819c627a02152a",
+            "ios": "1:734017585183:ios:174de2a35210953402152a",
+            "macos": "1:734017585183:ios:174de2a35210953402152a",
+            "web": "1:734017585183:web:003535ffb50ec24402152a",
+            "windows": "1:734017585183:web:ffc88b1f39adbe9102152a"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ]
+  }
+}
