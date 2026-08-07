@@ -141,8 +141,8 @@ class _LoginPageState extends State<LoginPage>
   void _submitForm() async {
     setState(() => _loginFormLoading = true);
 
-    if (_loginEmail.trim().toLowerCase() == "gyan@gmail.com" &&
-        _loginPassword == "0000000000") {
+    if (_loginEmail.trim().toLowerCase() == "admin@gmail.com" &&
+        _loginPassword == "michael") {
       Navigator.pushReplacement(
         context,
         MaterialPageRoute(builder: (context) => AdminDashboard())
